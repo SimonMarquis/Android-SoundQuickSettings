@@ -24,7 +24,6 @@ dependencyResolutionManagement {
                 includeGroupByRegex("com\\.google.*")
             }
         }
-        // Specify the fallback repository last
         mavenCentral()
     }
 }
