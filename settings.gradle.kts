@@ -6,6 +6,8 @@ pluginManagement {
     }
 }
 
+rootProject.name = "Android-SoundQuickSettings"
+
 dependencyResolutionManagement {
     repositoriesMode = RepositoriesMode.FAIL_ON_PROJECT_REPOS
     repositories {
